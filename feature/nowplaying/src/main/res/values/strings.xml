@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Streaming quality sheet (⋮ › Streaming quality, #716). The rows say exactly what
+         Settings › Audio & Quality says for the same switches, so the two read as one setting. -->
+    <string name="np_quality_title">Streaming quality</string>
+    <string name="np_quality_when">Changes apply from the next song</string>
+    <string name="np_quality_lossless_title">Lossless</string>
+    <string name="np_quality_lossless_subtitle_active">Streams in FLAC</string>
+    <string name="np_quality_lossless_subtitle_off">Off: songs play from JioSaavn or YouTube</string>
+    <string name="np_quality_lossless_subtitle_no_source">No lossless source set up yet</string>
+    <string name="np_quality_save_data_title">Data saver</string>
+    <string name="np_quality_data_saver_subtitle">Lower quality streams on mobile data</string>
+    <string name="np_quality_prefer_tidal_aac_title">Prefer Tidal AAC while streaming</string>
+    <string name="np_quality_prefer_tidal_aac_subtitle">Smaller streams when Tidal has the song</string>
+    <string name="np_quality_allowance_note">FLAC and AAC from Tidal count toward today\'s Tidal allowance; your own Qobuz account doesn\'t. Lossless off saves it.</string>
+
+    <!-- Play on (Remote v2, spec 2026-11-03 §3, §6): the cast button's sheet lists this phone, the linked browsers and the
+         Cast speakers. A browser is named as it was linked: "Chrome on Windows"; its app alone is "Chrome". -->
+    <string name="play_on_title">Play on</string>
+    <string name="play_on_button">Play on another device</string>
+    <!-- The button's description while the music plays elsewhere. %1$s: the device. -->
+    <string name="play_on_button_playing">Playing on %1$s</string>
+    <string name="play_on_this_phone">This phone</string>
+    <string name="play_on_browsers">Browsers</string>
+    <string name="play_on_speakers">Speakers</string>
+    <!-- A browser row's line. -->
+    <string name="play_on_browser_ready">Ready</string>
+    <!-- %1$s: the song the browser plays now (picking it plays this phone's music instead). -->
+    <string name="play_on_browser_playing">Playing %1$s</string>
+    <string name="play_on_browser_needs_click">Click the AMmusic tab once first</string>
+    <string name="play_on_browser_reload">Reload the AMmusic tab to play there</string>
+    <string name="play_on_browser_not_open">Open play.AMmusic to play there</string>
+    <!-- The browser playing this phone's music, in the sheet and on Now Playing. %1$s: the browser. -->
+    <string name="play_on_playing_on">Playing on %1$s</string>
+    <string name="play_on_starting_on">Starting on %1$s…</string>
+    <!-- A Cast speaker on its way. %1$s: the speaker. -->
+    <string name="play_on_connecting_to">Connecting to %1$s…</string>
+    <!-- %1$s: the browser's app ("Chrome"). -->
+    <string name="play_on_reconnecting">Reconnecting to %1$s…</string>
+    <string name="play_on_click_tab">Click the AMmusic tab once in %1$s</string>
+    <string name="play_on_browser_volume">Browser volume</string>
+    <string name="play_on_browser_note">The browser plays with its own sound settings: its equalizer and crossfade apply, not this phone\'s.</string>
+    <!-- The v1 remote sheet's row for a browser that can play this phone's queue. -->
+    <string name="play_on_remote_play_here">Play this phone\'s music here</string>
+    <string name="play_on_browser_unavailable">That browser\'s tab closed. Open it again to play there.</string>
+
+    <!-- What happened to a browser session, as a snackbar. %1$s: the browser ("Chrome on Windows"). -->
+    <string name="play_on_notice_closed">%1$s closed. Your music is back on this phone.</string>
+    <string name="play_on_notice_lost">Lost the connection to %1$s. Your music is back on this phone.</string>
+    <string name="play_on_notice_own_music">%1$s is playing its own music now.</string>
+    <string name="play_on_notice_unlinked">%1$s was unlinked. Your music is back on this phone.</string>
+    <string name="play_on_notice_no_answer">%1$s didn\'t answer. Your music stayed on this phone.</string>
+    <!-- Songs only this phone has, stepped over on a browser (once a session). -->
+    <plurals name="play_on_notice_skipped">
+        <item quantity="one">Skipped %1$d song that\'s only on this phone</item>
+        <item quantity="other">Skipped %1$d songs that are only on this phone</item>
+    </plurals>
+    <string name="play_on_notice_play">Play</string>
+
+    <!-- The queue while a browser plays it. -->
+    <string name="play_on_queue_phone_only">Only on this phone</string>
+    <string name="play_on_queue_phone_only_tap">“%1$s” is only on your phone</string>
+    <string name="play_on_queue_play_here">Play on this phone</string>
+    <!-- Why a pinned action is missing from the Now Playing top bar (the pin editor says so under it). -->
+    <string name="np_hidden_casting">Hidden while casting</string>
+    <string name="np_hidden_download_mode">Nothing streams in Offline</string>
+    <string name="np_hidden_preview">Previews cannot be downloaded</string>
+    <string name="np_hidden_soundcloud">This plays the exact SoundCloud upload</string>
+    <string name="np_hidden_together">Hidden while listening together</string>
+    <string name="np_hidden_scanned">Not for songs from your folders</string>
+    <string name="np_hidden_cloud">Not for songs from your cloud storage</string>
+    <string name="np_hidden_no_cast">Cast isn\'t available on this phone</string>
+    <string name="np_hidden_other">Not available right now</string>
+    <string name="np_hidden_overflow">In the menu for now: no room on this screen</string>
+
+    <!-- Lyrics credit under Spicy Lyrics' lyrics in Now Playing (#837): "Lyrics by Spicy Lyrics · Uploaded by NAME · Made by NAME".
+         %1$s is the person's name on Spicy Lyrics (linked to their profile there). "Lyrics by Spicy Lyrics" stays in English. -->
+    <string name="lyrics_credit_uploaded_by">Uploaded by %1$s</string>
+    <string name="lyrics_credit_made_by">Made by %1$s</string>
+
+    <!-- Listen Together, guests add songs (spec 2026-11-04). The host's switch in the Session sheet. -->
+    <string name="listen_guests_add_title">Let guests add songs</string>
+    <string name="listen_guests_add_on">Their Play next and Add to queue go straight in</string>
+    <string name="listen_guests_add_off">You approve each song first</string>
+    <!-- Under that switch, for the host only, while their phone is in Offline mode: the room moves past a song the
+         host can't play, whether a guest added it or the host approved it. -->
+    <string name="listen_guests_add_offline_hint">You\'re Offline: songs you haven\'t downloaded will be skipped</string>
+    <!-- A guest's Session sheet when the host's app is older than guest adds. %1$s: the host's name. -->
+    <string name="listen_host_needs_update">%1$s\'s AMmusic needs an update to let you add songs</string>
+    <string name="listen_host_needs_update_unnamed">The host\'s AMmusic needs an update to let you add songs</string>
+    <!-- The chip on Now Playing for everyone but the adder. %1$s: who added; %2$s: the song. -->
+    <string name="listen_added_song">%1$s added %2$s</string>
+    <!-- %1$s: who added; %2$d: how many songs. -->
+    <plurals name="listen_added_songs">
+        <item quantity="one">%1$s added %2$d song</item>
+        <item quantity="other">%1$s added %2$d songs</item>
+    </plurals>
+    <!-- The host's phone couldn't play a song, so the room skipped it for everyone. %1$s: the song; %2$s: the host. -->
+    <string name="listen_skipped_unavailable">Skipped %1$s: %2$s can\'t play it</string>
+    <!-- The same, on the host's own phone. %1$s: the song. -->
+    <string name="listen_skipped_unavailable_you">Skipped %1$s: you can\'t play it</string>
+    <!-- Stands in for a song or a person whose name the room doesn't know. -->
+    <string name="listen_a_song">a song</string>
+    <string name="listen_someone">Someone</string>
+    <!-- TalkBack's action on a song in Up next: the host on any song, a guest on their own. -->
+    <string name="listen_remove_from_up_next">Remove from Up next</string>
+    <!-- Tuning, in the Playback speed sheet (same words as Settings > Audio & Quality > Tuning). -->
+    <string name="np_tuning_heading_standard">Tuning · Standard</string>
+    <string name="np_tuning_heading_hz">Tuning · A = %1$s Hz</string>
+    <!-- After "Playback speed · " on the speed action while tuning isn't 440: "A432". -->
+    <string name="np_tuning_action_mark">A%1$s</string>
+    <string name="np_tuning_custom">Custom</string>
+    <string name="np_tuning_custom_title">Custom tuning</string>
+    <string name="np_tuning_exact_label">Exact Hz</string>
+    <string name="np_tuning_hz_suffix">Hz</string>
+    <string name="np_tuning_exact_range">Any value from %1$s to %2$s Hz</string>
+    <string name="np_tuning_exact_lowest">Sets %1$s Hz, the lowest</string>
+    <string name="np_tuning_exact_highest">Sets %1$s Hz, the highest</string>
+    <string name="np_tuning_exact_invalid">Type a number, like %1$s or %2$s</string>
+    <string name="np_tuning_cents_lower">%1$s cents lower</string>
+    <string name="np_tuning_cents_higher">%1$s cents higher</string>
+    <string name="np_tuning_cents_standard">Standard pitch, as recorded</string>
+    <string name="np_tuning_set">Set</string>
+    <string name="np_tuning_cancel">Cancel</string>
+</resources>
